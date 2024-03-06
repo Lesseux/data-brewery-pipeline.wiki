@@ -22,10 +22,4 @@ Dataproc job details:
 
 ![dataproc_job_details](https://github.com/Lesseux/data-brewery-pipeline/assets/64799181/20b36917-b84c-462d-b350-fe8c845dfb41)
 
-Resulting data:
-data_lake_1:
-
-data_lake_2:
-
-data_lake_3:
 
