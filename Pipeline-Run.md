@@ -1,5 +1,7 @@
 Welcome to the data-brewery-pipeline wiki!
 
+Each pipeline run creates a new parquet partition (date_request=YYYYMMDD_hhmmss folder) of the obtained data in each data lake layer(1:Bronze, 2:Silver and 3:Gold).
+
 Bucket folders for Dataproc cluster metainfo, pyspark code and the data lake:
 
 ![buckets_001](https://github.com/Lesseux/data-brewery-pipeline/assets/64799181/90f16f88-6d7d-4538-a363-926c3399e470)
@@ -19,4 +21,11 @@ Airflow UI showing DAG graph after a succesfull run:
 Dataproc job details:
 
 ![dataproc_job_details](https://github.com/Lesseux/data-brewery-pipeline/assets/64799181/20b36917-b84c-462d-b350-fe8c845dfb41)
+
+Resulting data:
+data_lake_1:
+
+data_lake_2:
+
+data_lake_3:
 
